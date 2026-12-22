@@ -2,7 +2,8 @@
 // messages never matter. Works over this game's own server, or a Claude artifact's live room.
 export const newCode = () => { const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ', v = crypto.getRandomValues(new Uint8Array(4)); return [...v].map((n) => A[n % 24]).join(''); };
 export class Net {
-  constructor(id) { this.id = id; this.peers = new Map(); this.code = null; this.up = false; this.on = {}; this.want = false; this.last = null; }
+  constructor(id) { this.id = id; this.peers = new Map(); this.code = null; this.up = false; this.on = {}; this.want = false; this.last = null; addEventListener('pagehide', () => this._bye()); }
+  _bye() { if (this.ws?.readyState === 1) this.ws.send('{"t":"bye"}'); }
   get claude() { return !!window.claude?.use; }
   // resolves with '' or a reason: missing, full, taken, offline
   async join(code, make) {
@@ -40,5 +41,5 @@ export class Net {
     } catch { this.want = false; return 'offline'; }
   }
   send(o) { this.last = o; if (!this.up) return; if (this.room) this.room.presence({ s: o }).catch(() => {}); else if (this.ws?.readyState === 1 && this.ws.bufferedAmount < 65536) this.ws.send(JSON.stringify({ t: 'm', d: o })); }
-  leave() { this.want = false; this.up = false; this.retry = false; const w = this.ws, r = this.room; this.ws = this.room = null; if (w) w.close(); if (r) r.leave().catch(() => {}); this.peers.clear(); this.code = null; this.last = null; }
+  leave() { this.want = false; this._bye(); this.up = false; this.retry = false; const w = this.ws, r = this.room; this.ws = this.room = null; if (w) w.close(); if (r) r.leave().catch(() => {}); this.peers.clear(); this.code = null; this.last = null; }
 }

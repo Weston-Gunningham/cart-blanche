@@ -9,7 +9,13 @@
     "bake": "node tools/bake.mjs",
     "test": "node --test tests/"
   },
-  "engines": { "node": ">=20" },
-  "dependencies": { "ws": "8.18.3" },
-  "devDependencies": { "three": "0.180.0" }
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "8.23.4"
+  },
+  "devDependencies": {
+    "three": "0.180.0"
+  }
 }
