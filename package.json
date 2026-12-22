@@ -1,0 +1,15 @@
+{
+  "name": "cart-blanche",
+  "version": "1.0.0",
+  "description": "You are a tiny golf cart in a giant minigolf park. Five 18-hole courses, CPU rivals, online play.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "bake": "node tools/bake.mjs",
+    "test": "node --test tests/"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "ws": "8.18.3" },
+  "devDependencies": { "three": "0.180.0" }
+}

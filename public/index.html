@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cart Blanche</title>
+<meta name="claude:search" content="Cart Blanche is a 3D minigolf game for phones and computers. You are a tiny golf cart with eyes, driving around a giant minigolf park to reach your golf ball and putt it. It has five themed 18-hole courses with windmills, loops, cannons and portals, four computer rivals, and online rounds with friends. Also known as a mini golf or crazy golf driving game.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#2f93e8"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@500;700;800&display=swap">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-label="Game view"></canvas>
+<div id="hud" hidden>
+  <div id="top"><div id="hole" hidden><b id="hNum"></b><span id="hName"></span></div><div id="rows"></div><button id="bMenu" aria-label="Menu"><i></i><i></i><i></i></button></div>
+  <div id="way" hidden><svg viewBox="0 0 40 40" width="40" height="40"><path d="M20 3 35 34 20 26 5 34Z" fill="#ffd23f" stroke="#23303f" stroke-width="3.5" stroke-linejoin="round"/></svg><span id="wayT"></span></div>
+  <div id="say" role="status"></div><div id="big"></div>
+  <div id="gate" hidden><strong id="gN"></strong><span id="gB"></span><button id="gGo" class="btn red">Play here</button></div>
+  <div id="stick" hidden><i></i></div>
+  <div id="drive"><button id="bSpring" class="btn yellow" hidden>Spring to ball</button><div id="pads"><button id="bHorn" class="pad small">Honk</button><button id="bHop" class="pad">Hop</button><button id="bBoost" class="pad red"><em id="fuel"></em><span>Boost</span></button></div></div>
+  <div id="aim" hidden><button id="bBack" class="btn white">Drive off</button><div id="pull"><div id="pow"><em></em><u></u></div><div id="knob"><svg viewBox="0 0 60 60" width="60" height="60" aria-hidden="true"><circle cx="30" cy="30" r="27" fill="#fff"/><g fill="#d5dde6"><circle cx="22" cy="20" r="2.6"/><circle cx="32" cy="16" r="2.6"/><circle cx="41" cy="23" r="2.6"/><circle cx="28" cy="27" r="2.6"/><circle cx="18" cy="31" r="2.6"/><circle cx="37" cy="33" r="2.6"/><circle cx="26" cy="38" r="2.6"/><circle cx="43" cy="36" r="2.6"/><circle cx="35" cy="44" r="2.6"/></g></svg></div><p id="tip">Pull down, let go</p></div><button id="bOver" class="btn white">Bird's eye</button></div>
+</div>
+<div id="title"><h1><span>Cart</span><span>Blanche</span></h1><p id="load">Mowing the giant grass…</p><div id="tBtns" hidden><button id="tCont" class="btn yellow" hidden></button><button id="tPlay" class="btn red">Play a round</button><button id="tFriend" class="btn blue">Play a friend online</button><button id="tRoam" class="btn white">Just drive around</button></div></div>
+<div id="shade" hidden><section id="sheet" role="dialog" aria-modal="true"></section></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+// Colour and material choices per course.
+export const THEME = [
+  { felt: ['#3fae49', '#36a042'], rail: 'brick', railC: ['#c8553d', '#b84a35', '#d4674a', '#bf5a45'], side: '#8a5a44', side2: '#b98a66', ground: '#69b84a', ground2: '#4f9d3c', path: '#d9c49a', flag: '#ff4d3d', sign: '#ffcf3f', grass: ['#4f9f38', '#8fd44e'], fog: '#cfeefb', sky: ['#3d9be9', '#d8f3ff'], accent: '#ffd23f' },
+  { felt: ['#ff8fb0', '#f97da2'], rail: 'candy', railC: ['#fff4ee', '#e8364f'], side: '#c98a4b', side2: '#f0c081', ground: '#f3d7a0', ground2: '#e9c07d', path: '#fff1d6', flag: '#7a3cff', sign: '#ffffff', grass: ['#7ec850', '#c6ec7a'], fog: '#ffe9dc', sky: ['#ff9e7a', '#fff0d8'], accent: '#e8364f' },
+  { felt: ['#2bb3a3', '#24a394'], rail: 'plank', railC: ['#a8743f', '#8f6033', '#b9854d'], side: '#6b4627', side2: '#9b6b3c', ground: '#f1dca4', ground2: '#e2c484', path: '#c99a5b', flag: '#ffffff', sign: '#e84a3c', grass: ['#6fae4a', '#b7d96a'], fog: '#c9f2f2', sky: ['#1fa2d8', '#dffaf4'], accent: '#ff7a3c' },
+  { felt: ['#e39a45', '#d88b38'], rail: 'stone', railC: ['#d8c6a0', '#c4ae84', '#e4d6b6', '#b59c72'], side: '#6d4a37', side2: '#94684a', ground: '#ab6538', ground2: '#8c4e2a', path: '#d6a56a', flag: '#5fe08a', sign: '#7ee08a', grass: ['#5d8a3a', '#9cc255'], fog: '#ffd9b0', sky: ['#f0793e', '#ffe3b5'], accent: '#ff5a1f' },
+  { felt: ['#5541c0', '#4836ab'], rail: 'neon', railC: ['#1c1440'], glow: ['#28f0ff', '#ff3df0', '#a6ff3d', '#ffb02e'], side: '#181038', side2: '#2f2068', ground: '#2a1a5a', ground2: '#1b1042', path: '#5a3fb0', flag: '#28f0ff', sign: '#ff3df0', grass: ['#2540a8', '#36e0d0'], fog: '#1a1048', sky: ['#080418', '#3b1c80'], accent: '#28f0ff', night: true },
+];
