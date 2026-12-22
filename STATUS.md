@@ -12,7 +12,7 @@ First playable version, live at https://cart-blanche-iz9k.onrender.com (Render f
 | Random driving, three minutes per course | No traps and no escaping the park |
 | Two players through the server | Join by link, refuse and accept an invite, matching scorecards, reconnect after a drop, friend leaving, 90-second limit |
 | Two players through a copy of Claude's restrictions with a stand-in live room | Loads with nothing blocked, matching scorecards after three holes |
-| Two players on the live site | Joined by invite link, matching scorecards after three holes. Messages take about 32 ms each way |
+| Two players on the live site | Joined by invite link, matching scorecards after three holes. Messages took about 32 ms from one player to the other, both on this computer |
 | Four players on the live server | All hear each other, a fifth is refused. Messages only, not a played round |
 | Updating the live site | No failed page requests in 155 during a changeover |
 | Continue a saved round | Hole and both scores restored |
