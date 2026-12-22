@@ -12,4 +12,5 @@
 | Boost alone drives straight ahead | Works with one finger or a mouse |
 | Par is worked out by simulated players and capped at 5 | Consistent across 90 holes. Averages 24 plays per hole |
 | Extinction, Mount Cuppa, Lava Lanes and Rope Bridge were made easier | Beginner-level simulated players often failed to finish them |
+| Hosted on Render's free plan with a public GitHub repo | Owner approved 2026-12-22. Costs nothing |
 | All art and sound made in code | Fast first load (about 1 MB) and no licences to track |

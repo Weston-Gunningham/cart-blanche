@@ -5,4 +5,4 @@
 3. Check [DECISIONS](DECISIONS.md) before changing how the game plays, and [KNOWN-ISSUES](KNOWN-ISSUES.md) before reporting a fault.
 4. Run `npm test` before and after a change. Never call something checked that was not.
 
-Do not publish, push, or create a hosting service without the owner's yes.
+The game is live and pushing `main` updates it for everyone, so push only with the owner's yes.
